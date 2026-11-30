@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react'
-
-const API = '/api/v1'
+import { API } from '../api'
 
 export default function Trading({ token }) {
   const [orderBook, setOrderBook] = useState({ bids: [], asks: [] })

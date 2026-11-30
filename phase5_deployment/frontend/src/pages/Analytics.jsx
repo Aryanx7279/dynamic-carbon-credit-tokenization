@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, Legend, ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts'
-
-const API = '/api/v1'
+import { API } from '../api'
 
 export default function Analytics({ token }) {
   const [comp, setComp] = useState(null)
