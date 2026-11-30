@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from 'recharts'
-
-const API = '/api/v1'
+import { API } from '../api'
 
 function KPI({ label, value, sub, color = 'blue' }) {
   return (

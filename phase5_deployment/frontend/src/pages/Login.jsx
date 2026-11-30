@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
-
-const API = '/api/v1'
+import { API } from '../api'
 
 export default function Login({ onLogin }) {
   const [username, setUsername] = useState('')

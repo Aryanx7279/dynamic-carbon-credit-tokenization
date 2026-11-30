@@ -5,8 +5,7 @@ import Trading from './pages/Trading'
 import Analytics from './pages/Analytics'
 import Blockchain from './pages/Blockchain'
 import Login from './pages/Login'
-
-const API = '/api/v1'
+import { API } from './api'
 
 function App() {
   const getInitialToken = () => {
